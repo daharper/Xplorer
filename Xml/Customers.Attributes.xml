@@ -1,0 +1,14 @@
+﻿<Customers>
+  <Customer id="1" name="Northstar Supplies">
+    <Orders>
+      <Order id="101" status="outstanding" total="1750.00"/>
+      <Order id="102" status="paid" total="450.00"/>
+    </Orders>
+  </Customer>
+  <Customer id="2" name="Cedar Office Solutions">
+    <Orders>
+      <Order id="103" status="paid" total="325.00"/>
+      <Order id="104" status="outstanding" total="2450.00"/>
+    </Orders>
+  </Customer>
+</Customers>
