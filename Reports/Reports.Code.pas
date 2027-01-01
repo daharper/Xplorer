@@ -104,7 +104,8 @@ begin
   AddDelphi(Code_1);
 
   AddTitle('Mapping an Object');
-  AddText('The Xml Mapper can automatically map to object, but attributes can be used to resolve ambiguities.');
+  AddText('The XML mapper uses conventions to map XML to Delphi objects automatically.');
+  AddText('Attributes can be used to customise the mapping.');
 
   AddDelphi(Code_2);
 end;
