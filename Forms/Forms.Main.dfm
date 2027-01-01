@@ -32,7 +32,9 @@ object MainForm: TMainForm
     Caption = 'pnlTop'
     ShowCaption = False
     TabOrder = 1
+    ExplicitTop = -6
     object btnSummary: TButton
+      Tag = 4
       AlignWithMargins = True
       Left = 327
       Top = 6
@@ -45,9 +47,10 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 4
-      OnClick = btnSummaryClick
+      OnClick = ReportClick
     end
     object btnOutstanding: TButton
+      Tag = 3
       AlignWithMargins = True
       Left = 246
       Top = 6
@@ -60,9 +63,10 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 3
-      OnClick = btnOutstandingClick
+      OnClick = ReportClick
     end
     object btnDeliveries: TButton
+      Tag = 2
       AlignWithMargins = True
       Left = 165
       Top = 6
@@ -75,9 +79,10 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 2
-      OnClick = btnDeliveriesClick
+      OnClick = ReportClick
     end
     object btnAllOrders: TButton
+      Tag = 1
       AlignWithMargins = True
       Left = 84
       Top = 6
@@ -90,7 +95,7 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 1
-      OnClick = btnAllOrdersClick
+      OnClick = ReportClick
     end
     object btnAllCustomers: TButton
       AlignWithMargins = True
@@ -105,11 +110,12 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 0
-      OnClick = btnAllCustomersClick
+      OnClick = ReportClick
     end
     object btnRoundtrip: TButton
+      Tag = 7
       AlignWithMargins = True
-      Left = 570
+      Left = 599
       Top = 6
       Width = 75
       Height = 32
@@ -120,29 +126,31 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 5
-      OnClick = btnRoundtripClick
-      ExplicitLeft = 720
+      OnClick = ReportClick
+      ExplicitLeft = 570
     end
     object btnXCusts: TButton
+      Tag = 5
       AlignWithMargins = True
-      Left = 408
+      Left = 437
       Top = 6
       Width = 75
       Height = 32
       Hint = 'All Customers by Xml'
+      Margins.Left = 32
       Margins.Top = 6
       Align = alLeft
       Caption = 'X Custs'
       ParentShowHint = False
       ShowHint = True
       TabOrder = 6
-      OnClick = btnXCustsClick
-      ExplicitLeft = 489
-      ExplicitTop = 3
+      OnClick = ReportClick
+      ExplicitLeft = 408
     end
     object btnXOrders: TButton
+      Tag = 6
       AlignWithMargins = True
-      Left = 489
+      Left = 518
       Top = 6
       Width = 75
       Height = 32
@@ -153,40 +161,128 @@ object MainForm: TMainForm
       ParentShowHint = False
       ShowHint = True
       TabOrder = 7
-      OnClick = btnXOrdersClick
-      ExplicitLeft = 804
+      OnClick = ReportClick
+      ExplicitLeft = 489
     end
     object btnBuildXml: TButton
+      Tag = 8
       AlignWithMargins = True
-      Left = 651
+      Left = 680
       Top = 6
       Width = 75
       Height = 32
       Hint = 'Dynamically build XML'
       Margins.Top = 6
       Align = alLeft
-      Caption = 'Build Xml'
+      Caption = 'Dynamic'
       ParentShowHint = False
       ShowHint = True
       TabOrder = 8
-      OnClick = btnBuildXmlClick
-      ExplicitLeft = 842
+      OnClick = ReportClick
+      ExplicitLeft = 651
     end
     object btnFluent: TButton
+      Tag = 9
       AlignWithMargins = True
-      Left = 732
+      Left = 761
       Top = 6
       Width = 75
       Height = 32
       Hint = 'Fluently build XML'
       Margins.Top = 6
       Align = alLeft
-      Caption = 'Build Xml 2'
+      Caption = 'Fluent'
       ParentShowHint = False
       ShowHint = True
       TabOrder = 9
-      OnClick = btnFluentClick
-      ExplicitLeft = 891
+      OnClick = ReportClick
+      ExplicitLeft = 732
+    end
+    object btnShowLoading: TButton
+      Tag = 10
+      AlignWithMargins = True
+      Left = 871
+      Top = 6
+      Width = 75
+      Height = 32
+      Hint = 'Shows the loading and mapping code'
+      Margins.Left = 32
+      Margins.Top = 6
+      Align = alLeft
+      Caption = 'Loading'
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 10
+      OnClick = ReportClick
+      ExplicitLeft = 916
+    end
+    object btnShowDynamic: TButton
+      Tag = 11
+      AlignWithMargins = True
+      Left = 952
+      Top = 6
+      Width = 75
+      Height = 32
+      Hint = 'Shows dynamic xml construction'
+      Margins.Top = 6
+      Align = alLeft
+      Caption = 'Dynamic'
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 11
+      OnClick = ReportClick
+      ExplicitLeft = 996
+    end
+    object btnShowFluent: TButton
+      Tag = 12
+      AlignWithMargins = True
+      Left = 1033
+      Top = 6
+      Width = 75
+      Height = 32
+      Hint = 'Shows code to fluently build a document'
+      Margins.Top = 6
+      Align = alLeft
+      Caption = 'Fluent'
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 12
+      OnClick = ReportClick
+      ExplicitLeft = 1084
+    end
+    object btnShowXml: TButton
+      Tag = 14
+      AlignWithMargins = True
+      Left = 1195
+      Top = 6
+      Width = 75
+      Height = 32
+      Hint = 'Shows code manipulating the xml document'
+      Margins.Top = 6
+      Align = alLeft
+      Caption = 'Xml'
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 13
+      OnClick = ReportClick
+      ExplicitLeft = 1111
+    end
+    object btnShowObject: TButton
+      Tag = 13
+      AlignWithMargins = True
+      Left = 1114
+      Top = 6
+      Width = 75
+      Height = 32
+      Hint = 'Shows code manipulating the object graph'
+      Margins.Top = 6
+      Align = alLeft
+      Caption = 'Object'
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 14
+      OnClick = ReportClick
+      ExplicitLeft = 1111
     end
   end
   object sbMain: TStatusBar
@@ -260,31 +356,31 @@ object MainForm: TMainForm
       '}'
       ''
       'pre, code {'
-      '  font-family: Consolas, monospace;'
-      '  font-size: 13px;'
-      '  background: #182231;'
-      '  color: #C5D9EE;'
-      '  border-radius: 4px;'
+      '    font-family: Consolas, monospace;'
+      '    font-size: 12pt;'
+      '    background: #F5EFDC;'
+      '    color: #344054;'
+      '    border-radius: 4px;'
       '}'
       ''
       'pre {'
-      '  padding: 12px 16px;'
-      '  margin: 10px 0;'
-      '  border: 1px solid #29384C;'
-      '  line-height: 1.5;'
+      '    padding: 12px 16px;'
+      '    margin: 10px 0;'
+      '    border: 1px solid #D8CDB2;'
+      '    line-height: 1.5;'
       '}'
       ''
       'code {'
-      '  padding: 2px 5px;'
-      '  color: #8FC7FF;'
+      '    padding: 2px 5px;'
+      '    color: #315D87;'
       '}'
       ''
       'pre code {'
-      '  padding: 0;'
-      '  border: none;'
-      '  border-radius: 0;'
-      '  background: #182231;'
-      '  color: #C5D9EE;'
+      '    padding: 0;'
+      '    border: none;'
+      '    border-radius: 0;'
+      '    background: #F5EFDC;'
+      '    color: #344054;'
       '}'
       ''
       'blockquote {'

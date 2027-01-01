@@ -173,6 +173,11 @@ $(PostBuildEvent)]]></PostBuildEvent>
         <DCCReference Include="Aptus\Aptus.Text.pas"/>
         <DCCReference Include="Aptus\Aptus.Xml.pas"/>
         <DCCReference Include="Models\Models.Xplorer.pas"/>
+        <DCCReference Include="Utils\Utils.HtRenderer.pas"/>
+        <DCCReference Include="Utils\Utils.TreeViewLoader.pas"/>
+        <DCCReference Include="Reports\Reports.Standard.pas"/>
+        <DCCReference Include="Reports\Reports.Base.pas"/>
+        <DCCReference Include="Reports\Reports.Code.pas"/>
         <None Include="Xml\Customers.xml"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
@@ -205,12 +210,6 @@ $(PostBuildEvent)]]></PostBuildEvent>
                 <DeployFile LocalName="Win32\Debug\Xplorer.exe" Configuration="Debug" Class="ProjectOutput">
                     <Platform Name="Win32">
                         <RemoteName>Xplorer.exe</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
-                <DeployFile LocalName="Xml\Customers.Mixed.xml" Configuration="Debug" Class="ProjectFile">
-                    <Platform Name="Win32">
-                        <RemoteDir>.\</RemoteDir>
                         <Overwrite>true</Overwrite>
                     </Platform>
                 </DeployFile>

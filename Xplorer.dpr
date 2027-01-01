@@ -12,7 +12,12 @@ uses
   Aptus.Xml in 'Aptus\Aptus.Xml.pas',
   Vcl.Themes,
   Vcl.Styles,
-  Models.Xplorer in 'Models\Models.Xplorer.pas';
+  Models.Xplorer in 'Models\Models.Xplorer.pas',
+  Utils.HtRenderer in 'Utils\Utils.HtRenderer.pas',
+  Utils.TreeViewLoader in 'Utils\Utils.TreeViewLoader.pas',
+  Reports.Standard in 'Reports\Reports.Standard.pas',
+  Reports.Base in 'Reports\Reports.Base.pas',
+  Reports.Code in 'Reports\Reports.Code.pas';
 
 {$R *.res}
 
